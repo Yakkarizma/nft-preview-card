@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+
+/* Ana Renkler*/
+--Blue-500: hsl(215, 51%, 70%);
+--Cyan-400: hsl(178, 100%, 50%);
+
+/* Arkaplan Rengi*/
+--Blue-950: hsl(217, 54%, 11%);
+/* Kart Arkaplan Rengi*/
+--Blue-900: hsl(216, 50%, 16%);
+/* Çizgi Rengi*/
+--Blue-800: hsl(215, 32%, 27%);
+
+--White: hsl(0, 0%, 100%);
+}
+
+body{
+    font-size: 18px;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.container{
+    background-color: var(--Blue-950);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.icerik{
+    background-color: var(--Blue-900);
+    width: 500px;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.resim img{
+    border-radius: 20px;
+    width: 100%;
+    height: 100%;
+    margin-bottom: 20px;
+}
+
+.baslik{
+    color: var(--White);
+}
