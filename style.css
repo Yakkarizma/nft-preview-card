@@ -47,16 +47,57 @@ body{
     padding: 30px;
 }
 
-.resim img{
+.resim{
+    position: relative;
     border-radius: 20px;
-    width: 100%;
-    height: 100%;
+    overflow: hidden;
     margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.resim > img:first-child{
+    display: block;
+    width: 100%;
+    border-radius: 20px;
+}
+
+.resim::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--Cyan-400);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.resim .view-icon{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50px;
+    height: 50px;
+    opacity: 0;
+    z-index: 1;
+    transition: opacity 0.2s ease;
+}
+
+.resim:hover::after{
+    opacity: 0.5;
+}
+
+.resim:hover .view-icon{
+    opacity: 1;
 }
 
 .baslik{
     color: var(--White);
     margin-bottom: 20px;
+}
+
+.baslik:hover{
+    color: var(--Cyan-400);
+    cursor: pointer;
 }
 
 .yazi{
@@ -109,6 +150,11 @@ body{
     color: var(--Blue-500);
 }
 
-.kisi-isim{
+.kisi-bilgi span{
     color: var(--White);
+}
+
+.kisi-bilgi span:hover{
+    color: var(--Cyan-400);
+    cursor: pointer;
 }
