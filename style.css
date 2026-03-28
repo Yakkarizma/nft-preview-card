@@ -42,7 +42,7 @@ body{
 
 .icerik{
     background-color: var(--Blue-900);
-    width: 500px;
+    width: 400px;
     border-radius: 20px;
     padding: 30px;
 }
@@ -55,5 +55,60 @@ body{
 }
 
 .baslik{
+    color: var(--White);
+    margin-bottom: 20px;
+}
+
+.yazi{
+    color: var(--Blue-500);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.fiyat{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--Blue-800);
+}
+
+.eth{
+    color: var(--Cyan-400);
+}
+
+.eth img{
+    margin-right: 5px;
+    color: var(--Cyan-400);
+}
+
+.zaman{
+    display: flex;
+    align-items: center;
+    color: var(--Blue-500);
+}
+
+.zaman img{
+    margin-right: 5px;
+}
+
+.kisi{
+    display: flex;
+    align-items: center;
+}
+
+.kisi img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 15px;
+    border: 2px solid var(--White);
+}
+
+.kisi-bilgi{
+    color: var(--Blue-500);
+}
+
+.kisi-isim{
     color: var(--White);
 }
